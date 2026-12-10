@@ -181,8 +181,8 @@ public class Biblioteca {
                 Livro proximoLivro = estante.get(posLivro + 1);
 
                 // Adaptação: comparação de textos em vez de números.
-                if (livroAtual.titulo.compareToIgnoreCase(proximoLivro.titulo) > 0) {
-                    estante.set(posLivro, proximoLivro);
+                if (livroAtual.titulo.compareToIgnoreCase(proximoLivro.titulo) > 0) { //to comparando o titulo do livro atual com o proximo, n diferencia letas maisculas e minusculas
+                    estante.set(posLivro, proximoLivro); // c tiver fora de ordem alfabetica, faço a troca da posição dos livros
                     estante.set(posLivro + 1, livroAtual);
                 }
             }
